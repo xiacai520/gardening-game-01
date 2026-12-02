@@ -1,7 +1,8 @@
 # Bloom & Grow 🌱
 
-![Bloom & Grow](https://make.fun/badge/best-gardening-game-20261201-2200.svg)
-[![Bounty](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![make.fun](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/xiacai520/gardening-game-01/rank.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/xiacai520/gardening-game-01/reward.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
 
 A complete, original gardening game for the [make.fun best gardening game bounty](https://make.fun/c/best-gardening-game-20261201-2200). Plant seeds, water them, fight aphids and weeds, and sell your harvest across four seasons — 28 days to grow the richest garden you can.
 
